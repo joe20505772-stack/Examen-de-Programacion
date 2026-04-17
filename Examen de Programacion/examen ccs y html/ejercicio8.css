@@ -1,0 +1,15 @@
+a {
+    display: inline-block;
+    padding: 10px 14px;
+    background-color: #e9ecef;
+    color: #212529;
+    text-decoration: none;
+    border-radius: 6px;
+    margin-right: 8px;
+    font-family: Arial, sans-serif;
+}
+
+a:hover {
+    background-color: #0077b6;
+    color: #ffffff;
+}
